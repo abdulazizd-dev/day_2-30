@@ -1,0 +1,10 @@
+money = float(input("Qancha kredit olmoqchisiz endi, shep >>> "))
+foiz= int(input("Yillik foizi qancha bolishini xohlaysiz >>> "))
+oy= int(input("Oylar sonini kiriting >>> "))
+tolov = (money+money*foiz/100)/oy
+print(f"Kredit miqdori >>> {money:.2f}")
+print(f"Yillik foiz >>> {foiz} %")
+print(f"Jami oylar >>> {oy}")
+print(f"Oylik tolovingiz >>> {tolov:.2f} so'm")
+print("MrAbel bankiga xush kelibsiz")
+print("12.12.2026")
