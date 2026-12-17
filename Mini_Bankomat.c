@@ -7,15 +7,16 @@ int main(){
         scanf("%d",&p);
         if(p==pincode){
             printf("Tog'ri topdingiz, shep");
-            printf("\nBalansni korish uchun 1 ni bosing >>> ");
-            printf("\nPul qoshish uchun 2 ni bosing >>>");
-            printf("\nPul yechish uchun 3 ni kiriting>>> ");
+            printf("\nBalansni korish uchun 1 ni kiriting ");
+            printf("\nPul qoshish uchun 2 ni kiriting ");
+            printf("\nPul yechish uchun 3 ni kiriting \n");
+            printf(">>> ");
             scanf("%d/n",&num);
                 if(num==1){
                     printf("Balansingiz: %d",balans);
                     break;}
                 else if(num==2)
-                    printf("Pul qo'shildi");
+                    printf("Pul muvaffaqiyatli qo'shildi");
                 else if(num==3)
                     printf("Pul muvaffaqqiyatli yechildi");
                 else 
@@ -26,6 +27,4 @@ int main(){
             printf("Xato");
         }
     }
-
-
 }
