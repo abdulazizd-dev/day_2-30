@@ -3,7 +3,7 @@
 int main(){
     int pincode=1234,p,balans=9200,num;
     for(int i=1; i<=3; i++){
-        printf("\nPincodeni kiriting, shep >>> \n");
+        printf("\nPincodeni kiriting, shep >>> ");
         scanf("%d",&p);
         if(p==pincode){
             printf("Tog'ri topdingiz, shep");
