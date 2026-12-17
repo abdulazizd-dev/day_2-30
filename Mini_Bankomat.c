@@ -17,7 +17,7 @@ int main(){
                 else if(num==2)
                     printf("Pul qo'shildi");
                 else if(num==3)
-                    printf("Pul muvaffaqqiyatli qo'shildi");
+                    printf("Pul muvaffaqqiyatli yechildi");
                 else 
                     printf("Raqam xato kiritildi");
                     break;
